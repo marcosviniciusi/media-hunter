@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+SONARR_HUNTER_CONFIG=/etc/sonarr-series-hunter exec /usr/local/bin/sonarr-hunter.py "$@"

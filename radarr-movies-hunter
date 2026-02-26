@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+RADARR_HUNTER_CONFIG=/etc/radarr-movies-hunter exec /usr/local/bin/radarr-hunter.py "$@"
