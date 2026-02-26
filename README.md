@@ -1,4 +1,4 @@
-# *arr Hunter
+# Media Hunter
 
 Automated missing/upgrade searcher for **Sonarr** and **Radarr**. A lightweight, stateful replacement for [Huntarr](https://github.com/plexguide/Huntarr) written in Python.
 
